@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "rc_index": {
   "2020": 1.8492,
   "2021": 1.863,
@@ -35,5 +35,5 @@
    "tax_rc_index": 2.3
   }
  },
- "sig": "1d24818be6d348e6dfd748cded6f883e26ef7a1ac925ca3ce6083f80a4f923212916e0d730f257dabd08a7a2c55418fe01f2a99f648184be0a8d005d7050df02"
+ "sig": "c932f9f7a0e02f344b9d3ad5d07311770d3ece90dabb6730ed26bd3c9277f955c1a9e9e7552e6de980cfebf3292a8deb19a302b17d847066214b39d353a6b507"
 }
