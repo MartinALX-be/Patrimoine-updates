@@ -1,9 +1,9 @@
 {
- "version": "1.21.2",
- "date": "2026-12-06",
+ "version": "1.22.0",
+ "date": "2026-12-18",
  "file": "Patrimoine-Setup.exe",
- "sha256": "9ae886725ffb44f556e1898ddb7ddc72889abed5dd8d82fe2dbe9124f5b6e47a",
- "size": 44149526,
+ "sha256": "e5edc41bbdab5d481747c813a8cb8e156d440affa4cf39cca7e95774179bc80f",
+ "size": 44150220,
  "kind": "exe",
- "sig": "940768b486f263c4fb432d70ae75d9726c4097c3d3d0049e8cafd1f5bb8fdfb314bbcfccf9e15a2539c58ab07babbcdd85c4723308749a432654a7b8871e3104"
+ "sig": "4335f36f723ba256dbe1fa2aa788d897634191baa0564be049dc8067a13ea3e01f7235719d68d4c6f19629e83fd6be01ea07d98bfdf90ffa8e9c634fa9e28e01"
 }

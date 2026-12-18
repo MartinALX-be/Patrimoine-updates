@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "rc_index": {
   "2020": 1.8492,
   "2021": 1.863,
@@ -11,14 +11,14 @@
  },
  "fiscal": {
   "2024": {
-   "source": "SPF Finances — revenus 2024 (exercice 2025)",
+   "source": "SPF Finances, revenus 2024 (exercice 2025)",
    "tax_savings_exemption": 1020.0,
    "tax_dividend_exemption": 833.0,
    "tax_pension_ceiling_low": 1020.0,
    "tax_pension_ceiling_high": 1310.0
   },
   "2025": {
-   "source": "SPF Finances — revenus 2025 (exercice 2026), vérifié 10/2026",
+   "source": "SPF Finances, revenus 2025 (exercice 2026), vérifié 10/2026",
    "tax_savings_exemption": 1020.0,
    "tax_dividend_exemption": 833.0,
    "tax_pension_ceiling_low": 1050.0,
@@ -26,7 +26,7 @@
    "tax_rc_index": 2.2446
   },
   "2026": {
-   "source": "SPF Finances — revenus 2026 (exercice 2027), montants gelés, vérifié 10/2026",
+   "source": "SPF Finances, revenus 2026 (exercice 2027), montants gelés, vérifié 10/2026",
    "tax_savings_exemption": 1020.0,
    "tax_dividend_exemption": 833.0,
    "tax_pension_ceiling_low": 1050.0,
@@ -35,5 +35,5 @@
    "tax_rc_index": 2.3
   }
  },
- "sig": "c932f9f7a0e02f344b9d3ad5d07311770d3ece90dabb6730ed26bd3c9277f955c1a9e9e7552e6de980cfebf3292a8deb19a302b17d847066214b39d353a6b507"
+ "sig": "77f8d71d0d61c1ac05ae62555315851d50a4392433ab27f84b831b0de7f434c44844573771535004aca47a69b52fb42870ed19d99fd22c1aaaf4e45ea60f8b06"
 }
