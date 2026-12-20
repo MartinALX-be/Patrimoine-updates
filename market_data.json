@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T11:42:02+00:00",
+ "generated_at": "2026-12-20T11:49:14+00:00",
  "errors": {},
  "buffett": {
   "ratio": 254.7,
@@ -51,9 +51,9 @@
   "source": "Baromètre Patrimoine — calculé par l'éditeur (FRED : S&P 500, VIX, écart de crédit, taux 10 ans)"
  },
  "crypto_sentiment": {
-  "value": 12,
+  "value": 13,
   "label": "Peur extrême",
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "source": "alternative.me — Crypto Fear & Greed Index"
  },
  "inflation_be": {
