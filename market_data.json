@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-28T15:55:27+00:00",
+ "generated_at": "2026-12-29T14:44:49+00:00",
  "errors": {},
  "buffett": {
   "ratio": 254.6,
@@ -13,47 +13,47 @@
   "source": "Réserve fédérale (FRED : NCBEILQ027S ÷ GDP), extrapolé avec le S&P 500"
  },
  "sentiment": {
-  "value": 35,
-  "label": "Peur",
-  "as_of": "2026-12-22",
+  "value": 46,
+  "label": "Neutre",
+  "as_of": "2026-12-24",
   "components": [
    {
     "key": "momentum",
     "label": "Élan du S&P 500 (vs moyenne 125 j)",
-    "raw": -0.02926,
-    "score": 13
+    "raw": -0.01439,
+    "score": 18
    },
    {
     "key": "strength",
     "label": "Proximité du plus haut annuel",
-    "raw": -0.06406,
-    "score": 9
+    "raw": -0.04962,
+    "score": 18
    },
    {
     "key": "volatility",
     "label": "Volatilité VIX (vs moyenne 50 j)",
-    "raw": 0.17876,
-    "score": 88
+    "raw": 0.29877,
+    "score": 100
    },
    {
     "key": "credit",
     "label": "Écart de crédit haut rendement",
-    "raw": -3.58,
-    "score": 7
+    "raw": -3.53,
+    "score": 8
    },
    {
     "key": "safe_haven",
     "label": "Actions vs obligations (20 j)",
-    "raw": 0.01868,
-    "score": 60
+    "raw": 0.0488,
+    "score": 84
    }
   ],
   "source": "Baromètre Patrimoine — calculé par l'éditeur (FRED : S&P 500, VIX, écart de crédit, taux 10 ans)"
  },
  "crypto_sentiment": {
-  "value": 13,
+  "value": 12,
   "label": "Peur extrême",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "source": "alternative.me — Crypto Fear & Greed Index"
  },
  "inflation_be": {
